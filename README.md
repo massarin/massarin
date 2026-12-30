@@ -28,13 +28,13 @@ A hitchhiker of the cosmos, with a background in computational methods and progr
 
 ![larnsce's GIF](assets/gugs.gif)
 
-*Current User: @larnsce | Last update: 2026-12-29T06:30:53.822534*
+*Current User: @larnsce | Last update: 2026-12-30T05:37:12.489728*
 
 ➡️ *[Click to giphy your username](https://github.com/massarin/massarin/issues/new?title=GUGS%20simulation%20request.&body=Use%20my%20github%20username%20as%20initial%20conditions%20to%20an%20n-body%20simulation!)* [^2]
 
 | User | Time |
 |------|------------|
-| @larnsce | 467d 13h 4m |
+| @larnsce | 468d 12h 10m |
 | @massarin | 19d 19h 45m |
 | @bonschorno | 31m |
 
